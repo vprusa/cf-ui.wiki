@@ -14,7 +14,7 @@ Cons:
 
 1. triggered build when PR / new commit
 
-rerun test on PR:
+rerun tests for PR:
 ```
 ok to test
 test this please
