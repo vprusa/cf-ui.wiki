@@ -27,6 +27,7 @@ test this please
 TODO:
  - distinguish passed vs failing tests vs error in tests to record file name..
       - problem with ending test recording in case of errors
+ - start recording in smaller scope (g.e. use in fixtures for methods not for whole test file)
 
 ## Storing script and automation files
 
@@ -37,3 +38,4 @@ Scripts stored in:
 
 Python scripts used in automation bash scripts:
  - ```from common.Flv2Gif import convertFlv2Gif()```
+
